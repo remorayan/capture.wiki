@@ -23,7 +23,7 @@ Neural network training is about finding weights that minimize prediction error.
 
 Our initial weights will be as following: `w1 = 0.12`, `w2 = 0.24`, `w3 = 0.11`, `w4 = 0.05`, `w5 = 0.17` and `w6 = 0.19`
 
-![Capture1](C:\Users\remorayan\Desktop\Capture1.PNG)
+
 
 ## Dataset
 
